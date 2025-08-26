@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <!-- Display Section -->
+            <div class="display-section">
+                <div class="memory-indicator" id="memoryIndicator">M</div>
+                <div class="angle-mode" id="angleMode">DEG</div>
+                <div class="display" id="display">0</div>
+            </div>
+
+            <!-- Button Grid -->
+            <div class="button-grid">
+                <!-- Row 1: Memory Functions -->
+                <button class="btn memory" data-action="mc">MC</button>
+                <button class="btn memory" data-action="mr">MR</button>
+                <button class="btn memory" data-action="m-plus">M+</button>
+                <button class="btn memory" data-action="m-minus">M-</button>
+                <button class="btn memory" data-action="ms">MS</button>
+
+                <!-- Row 2: Scientific Functions -->
+                <button class="btn scientific" data-action="sin">sin</button>
+                <button class="btn scientific" data-action="cos">cos</button>
+                <button class="btn scientific" data-action="tan">tan</button>
+                <button class="btn scientific" data-action="ln">ln</button>
+                <button class="btn scientific" data-action="log">log</button>
+
+                <!-- Row 3: More Scientific Functions -->
+                <button class="btn scientific" data-action="asin">sin⁻¹</button>
+                <button class="btn scientific" data-action="acos">cos⁻¹</button>
+                <button class="btn scientific" data-action="atan">tan⁻¹</button>
+                <button class="btn scientific" data-action="exp">eˣ</button>
+                <button class="btn scientific" data-action="pow10">10ˣ</button>
+
+                <!-- Row 4: Power Functions -->
+                <button class="btn scientific" data-action="square">x²</button>
+                <button class="btn scientific" data-action="cube">x³</button>
+                <button class="btn scientific" data-action="power">xʸ</button>
+                <button class="btn scientific" data-action="sqrt">√x</button>
+                <button class="btn scientific" data-action="cbrt">³√x</button>
+
+                <!-- Row 5: More Functions -->
+                <button class="btn scientific" data-action="factorial">n!</button>
+                <button class="btn scientific" data-action="abs">|x|</button>
+                <button class="btn scientific" data-action="pi">π</button>
+                <button class="btn scientific" data-action="e">e</button>
+                <button class="btn special" data-action="deg-rad">DEG</button>
+
+                <!-- Row 6: Clear and Parentheses -->
+                <button class="btn clear" data-action="clear">C</button>
+                <button class="btn clear" data-action="backspace">⌫</button>
+                <button class="btn operation" data-action="open-paren">(</button>
+                <button class="btn operation" data-action="close-paren">)</button>
+                <button class="btn operation" data-action="divide">÷</button>
+
+                <!-- Row 7: Numbers 7-9 -->
+                <button class="btn number" data-action="7">7</button>
+                <button class="btn number" data-action="8">8</button>
+                <button class="btn number" data-action="9">9</button>
+                <button class="btn operation" data-action="multiply">×</button>
+                <button class="btn equals equals-tall" data-action="equals">=</button>
+
+                <!-- Row 8: Numbers 4-6 -->
+                <button class="btn number" data-action="4">4</button>
+                <button class="btn number" data-action="5">5</button>
+                <button class="btn number" data-action="6">6</button>
+                <button class="btn operation" data-action="add">+</button>
+
+                <!-- Row 9: Numbers 1-3 -->
+                <button class="btn number" data-action="1">1</button>
+                <button class="btn number" data-action="2">2</button>
+                <button class="btn number" data-action="3">3</button>
+                <button class="btn operation" data-action="subtract">-</button>
+
+                <!-- Row 10: Zero and Decimal -->
+                <button class="btn number zero-wide" data-action="0">0</button>
+                <button class="btn number" data-action="decimal">.</button>
+                <button class="btn operation" data-action="power">^</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
